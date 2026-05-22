@@ -1,0 +1,149 @@
+<html>
+<head>
+    <title>Foodie Express</title>
+
+    <link rel="stylesheet" href="sumatif.css">
+
+    <link rel="preconnect" href="header.jpg">
+    <link rel="preconnect" href="header.jpg">
+</head>
+<body>
+
+    <header>
+        <div class="logo">🍔 Foodie Express</div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="cart-box">
+            🛒 Cart: <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Delicious Food Delivered Fast</h1>
+            <p>Order your favorite meals anytime and anywhere.</p>
+            <button onclick="scrollToMenu()">Order Now</button>
+        </div>
+    </section>
+
+    <section class="search-section">
+        <input type="text" id="searchInput" placeholder="Search food..." onkeyup="searchFood()">
+    </section>
+
+    <section class="menu-section" id="menu">
+
+        <h2>Popular Foods</h2>
+
+        <div class="food-container">
+
+            <div class="food-card">
+                <img src="cheseburger.jpg" alt="Burger">
+
+                <h3>Cheese Burger</h3>
+
+                <p class="price">Rp50.000</p>
+
+                <button onclick="addToCart('Cheese Burger')">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="food-card">
+                <img src="pizza.jpg" alt="Pizza">
+
+                <h3>Pepperoni Pizza</h3>
+
+                <p class="price">Rp75.000</p>
+
+                <button onclick="addToCart('Pepperoni Pizza')">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="food-card">
+                <img src="creamy.jpg" alt="Pasta">
+
+                <h3>Creamy Pasta</h3>
+
+                <p class="price">Rp55.000</p>
+
+                <button onclick="addToCart('Creamy Pasta')">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="food-card">
+                <img src="salad.jpg" alt="Salad">
+
+                <h3>Healthy Salad</h3>
+
+                <p class="price">Rp40.000</p>
+
+                <button onclick="addToCart('Healthy Salad')">
+                    Add to Cart
+                </button>
+            </div>
+			
+            <div class="food-card">
+                <img src="frenchfries.jpg" alt="Burger">
+
+                <h3>French Fries</h3>
+
+                <p class="price">Rp40.000</p>
+
+                <button onclick="addToCart('Cheese Burger')">
+                    Add to Cart
+                </button>
+            </div>
+			
+            <div class="food-card">
+                <img src="macaronii.jpg" alt="Burger">
+
+                <h3>Macaroni</h3>
+
+                <p class="price">Rp75.000</p>
+
+                <button onclick="addToCart('Cheese Burger')">
+                    Add to Cart
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Us</h2>
+
+        <p>
+            Foodie Express is a modern online food ordering website inspired by GoFood.
+        </p>
+    </section>
+
+    <section class="contact" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Email: foodieexpress@gmail.com</p>
+
+        <p>Phone: +62 812 3456 7890</p>
+
+    </section>
+
+    <div id="notification">
+        Item Added to Cart!
+    </div>
+
+    <footer>
+        <p>© 2026 Foodie Express</p>
+    </footer>
+
+    <script src="sumatif.js"></script>
+
+</body>
+</html>
